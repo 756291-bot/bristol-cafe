@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Bristol Harbour Cafe or view the cafe opening hours.">
+    <title>Contact | Bristol Harbour Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <h1>Bristol Harbour Cafe</h1>
+
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a class="active" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <p class="small-heading">Get in touch</p>
+            <h2>Contact Us</h2>
+            <p>Visit the cafe or send us a message using the form below.</p>
+        </section>
+
+        <section class="contact-grid">
+            <div class="contact-information">
+                <h2>Visit the Cafe</h2>
+
+                <div class="contact-item">
+                    <h3>Address</h3>
+                    <p>Harbour Number 23</p>
+                    <p>Bristol City Centre</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Opening Hours</h3>
+                    <p>Monday to Saturday</p>
+                    <p>9:00am to 5:00pm</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Sunday</h3>
+                    <p>Closed</p>
+                </div>
+            </div>
+
+            <form action="#" method="post">
+                <h2>Send a Message</h2>
+
+                <div class="field">
+                    <label for="visitor-name">Your Name</label>
+
+                    <input
+                        id="visitor-name"
+                        name="visitor-name"
+                        type="text"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="visitor-email">Your Email</label>
+
+                    <input
+                        id="visitor-email"
+                        name="visitor-email"
+                        type="email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bristol Harbour Cafe. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
